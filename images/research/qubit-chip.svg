@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240.0 140.0" width="240px" height="140px" version="1.1" font-family="TeX Gyre Heros">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>FigWorks v0.12.0, https://github.com/maiani/figworks</dc:title>
+          </cc:Agent>
+        </dc:creator>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="qubit-chip" transform="translate(4 10.35) scale(1 1) translate(116 56.8)" data-figworks-source-box="-116 -56.8 232 119.3" data-figworks-allocation="0 0 240 140" data-figworks-panel="scene">
+    <g>
+  <defs>
+    <clipPath id="metal-0-sides-hole0_sidem1-visible">
+      <path clip-rule="evenodd" d="M -65.27 -13.17 L -64.45 -12.95 L -64.65 -12.69 L -65.27 -12.86 Z  M -58.0 -21.16 L -58.06 -21.0 L -62.96 -14.82 L -64.7 -15.3 L -65.27 -14.59 L -65.21 -15.7 L -58.45 -24.22 L -58.27 -24.32 L -58.08 -24.25 L -58.0 -24.07 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-hole0_sidem2-visible">
+      <path clip-rule="evenodd" d="M -58.32 -20.91 L -58.48 -21.05 L -58.5 -24.07 L -58.44 -24.24 L -58.28 -24.32 L -40.06 -19.34 L -39.9 -19.21 L -39.88 -18.62 L -40.24 -18.72 L -42.04 -16.45 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem4-visible">
+      <path clip-rule="evenodd" d="M -55.58 -7.52 L -55.63 -7.36 L -56.73 -5.98 L -58.47 -6.46 L -59.04 -5.74 L -59.03 -6.78 L -56.03 -10.59 L -55.85 -10.68 L -55.66 -10.62 L -55.58 -10.43 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem10-visible">
+      <path clip-rule="evenodd" d="M -37.64 -16.57 L -37.72 -16.81 L -36.37 -18.51 L -36.37 -18.03 L -37.55 -16.52 Z  M -36.54 -20.97 L -36.37 -20.73 L -36.37 -19.21 L -37.15 -19.43 L -37.72 -18.71 L -37.66 -19.82 L -36.74 -20.95 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem12-visible">
+      <path clip-rule="evenodd" d="M -45.94 -20.85 L -45.12 -20.62 L -45.32 -20.37 L -45.94 -20.54 Z  M -42.48 -24.03 L -43.63 -22.5 L -45.37 -22.98 L -45.94 -22.26 L -45.88 -23.37 L -42.92 -27.1 L -42.75 -27.2 L -42.56 -27.13 L -42.48 -26.95 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem15-visible">
+      <path clip-rule="evenodd" d="M -20.02 -24.69 L -20.18 -24.82 L -20.2 -27.84 L -20.14 -28.01 L -19.98 -28.09 L 4.59 -21.37 L 4.75 -21.24 L 4.77 -20.65 L 4.41 -20.75 L 2.61 -18.48 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem24-visible">
+      <path clip-rule="evenodd" d="M -11.67 -35.05 L -11.72 -34.89 L -14.51 -31.38 L -16.25 -31.86 L -16.82 -31.14 L -16.77 -32.26 L -12.12 -38.12 L -11.94 -38.21 L -11.75 -38.15 L -11.67 -37.96 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem27-visible">
+      <path clip-rule="evenodd" d="M -64.55 -29.76 L -64.71 -29.89 L -64.73 -32.91 L -64.67 -33.08 L -64.51 -33.16 L -46.29 -28.18 L -46.13 -28.05 L -46.1 -27.46 L -46.47 -27.56 L -48.26 -25.29 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem33-visible">
+      <path clip-rule="evenodd" d="M -69.55 -12.32 L -69.71 -12.45 L -69.74 -15.47 L -69.67 -15.64 L -69.42 -15.71 L -67.51 -15.17 L -67.42 -14.98 L -67.42 -14.49 L -67.79 -14.59 L -68.26 -13.99 L -67.42 -13.77 L -67.42 -13.45 L -68.37 -13.71 L -68.37 -11.99 Z "/>
+    </clipPath>
+    <clipPath id="metal-0-sides-sidem35-visible">
+      <path clip-rule="evenodd" d="M -68.59 -10.76 L -68.75 -10.89 L -68.77 -13.91 L -68.71 -14.08 L -68.55 -14.16 L -59.39 -11.67 L -59.23 -11.53 L -59.21 -10.94 L -59.57 -11.04 L -61.37 -8.78 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-hole0_sidem2-visible">
+      <path clip-rule="evenodd" d="M 58.22 7.6 L 58.02 7.85 L 42.57 11.15 L 41.06 8.72 L 40.75 8.79 L 40.77 8.21 L 40.94 8.08 L 58.01 4.44 L 58.16 4.53 L 58.22 4.69 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-hole0_sidem3-visible">
+      <path clip-rule="evenodd" d="M 62.38 15.2 L 57.76 7.74 L 57.72 4.69 L 57.78 4.52 L 57.95 4.44 L 58.18 4.56 L 64.36 14.54 L 64.4 15.83 L 63.82 14.89 Z  M 64.4 17.27 L 63.75 17.41 L 63.58 17.14 L 64.4 16.96 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem0-visible">
+      <path clip-rule="evenodd" d="M 42.61 21.2 L 36.34 11.07 L 36.3 8.02 L 36.37 7.85 L 36.53 7.77 L 36.76 7.89 L 44.03 19.62 L 44.06 20.92 L 43.63 20.22 L 42.95 21.09 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem7-visible">
+      <path clip-rule="evenodd" d="M 47.52 20.51 L 47.69 20.75 L 47.69 22.64 L 46.67 22.36 L 46.1 23.07 L 46.16 21.96 L 47.32 20.53 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem8-visible">
+      <path clip-rule="evenodd" d="M 67.65 19.39 L 67.45 19.63 L 50.2 23.32 L 47.19 22.5 L 47.19 20.75 L 47.39 20.5 L 67.43 16.23 L 67.58 16.31 L 67.65 16.48 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem10-visible">
+      <path clip-rule="evenodd" d="M 68.84 17.88 L 68.64 18.13 L 67.25 18.43 L 67.25 16.66 L 66.46 16.83 L 66.46 16.52 L 67.16 16.37 L 66.78 15.77 L 66.46 15.83 L 66.46 15.37 L 66.56 15.18 L 68.54 14.73 L 68.78 14.81 L 68.84 14.97 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem12-visible">
+      <path clip-rule="evenodd" d="M 62.66 4.78 L 62.61 4.94 L 62.38 5.23 L 61.45 3.73 L 61.08 4.2 L 61.09 3.16 L 62.22 1.72 L 62.4 1.62 L 62.58 1.69 L 62.66 1.87 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem18-visible">
+      <path clip-rule="evenodd" d="M 28.27 -22.8 L 28.22 -22.65 L 26.28 -20.2 L 24.54 -20.68 L 23.97 -19.96 L 23.98 -21.0 L 27.83 -25.87 L 28.0 -25.97 L 28.19 -25.9 L 28.27 -25.72 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem25-visible">
+      <path clip-rule="evenodd" d="M 20.77 -13.51 L 20.61 -13.64 L 20.59 -16.66 L 20.65 -16.83 L 20.81 -16.91 L 45.38 -10.19 L 45.54 -10.06 L 45.56 -9.47 L 45.2 -9.57 L 43.4 -7.3 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem27-visible">
+      <path clip-rule="evenodd" d="M 40.59 -0.94 L 40.43 -1.07 L 40.41 -4.09 L 40.48 -4.26 L 40.64 -4.34 L 58.86 0.64 L 59.02 0.77 L 59.04 1.36 L 58.67 1.26 L 57.88 2.27 L 57.65 2.41 L 54.93 2.99 Z "/>
+    </clipPath>
+    <clipPath id="metal-1-sides-sidem30-visible">
+      <path clip-rule="evenodd" d="M 38.22 10.67 L 37.53 9.56 L 37.5 9.26 L 38.45 10.78 L 38.36 10.77 Z  M 37.96 6.38 L 38.68 7.62 L 38.68 8.78 L 38.1 7.85 L 37.5 7.97 L 37.5 6.52 L 37.56 6.35 L 37.82 6.28 Z "/>
+    </clipPath>
+  </defs>
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>VecView v0.5.0, https://github.com/maiani/vecview</dc:title>
+          </cc:Agent>
+        </dc:creator>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <polygon stroke="#6f7682" stroke-width="0.7" id="chip-top-pz" points="-116.0,7.12 65.28,56.81 116.0,-7.12 -65.28,-56.81" stroke-linejoin="round" fill="#eef1f5"/>
+  <polygon stroke="#6f7682" stroke-width="0.7" id="chip-sides-px" points="65.28,62.47 116.0,-1.46 116.0,-7.12 65.28,56.81" stroke-linejoin="round" fill="#c3cad3"/>
+  <polygon stroke="#6f7682" stroke-width="0.7" id="chip-sides-my" points="-116.0,7.12 -116.0,12.79 65.28,62.47 65.28,56.81" stroke-linejoin="round" fill="#c3cad3"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem24-visible)" id="metal-0-sides-sidem24" points="-16.57,-29.19 -11.92,-35.05 -11.92,-37.96 -16.57,-32.1" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem27-visible)" id="metal-0-sides-sidem27" points="-64.48,-30.0 -46.35,-25.03 -46.35,-27.94 -64.48,-32.91" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem20" points="13.34,-20.99 17.15,-25.79 17.15,-28.7 13.34,-23.9" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem12-visible)" id="metal-0-sides-sidem12" points="-45.69,-20.31 -42.73,-24.03 -42.73,-26.95 -45.69,-23.22" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem14" points="-24.6,-19.07 -19.95,-24.93 -19.95,-27.84 -24.6,-21.98" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem15-visible)" id="metal-0-sides-sidem15" points="-19.95,-24.93 4.52,-18.22 4.52,-21.13 -19.95,-27.84" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem13" points="-42.73,-24.03 -24.6,-19.07 -24.6,-21.98 -42.73,-26.95" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-2-top-pz" points="-89.71,-28.93 -91.57,-26.58 -69.82,-20.62 -67.96,-22.97" stroke-linejoin="round" fill="#b9dcec"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-2-sides-sidem1" points="-91.57,-23.67 -69.82,-17.71 -69.82,-20.62 -91.57,-26.58" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem18-visible)" id="metal-1-sides-sidem18" points="24.22,-18.01 28.02,-22.8 28.02,-25.72 24.22,-20.92" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-2-sides-sidem2" points="-69.82,-17.71 -67.96,-20.05 -67.96,-22.97 -69.82,-20.62" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem19" points="9.96,-16.73 13.34,-20.99 13.34,-23.9 9.96,-19.64" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-hole0_sidem2-visible)" id="metal-0-sides-hole0_sidem2" points="-58.25,-21.16 -40.13,-16.19 -40.13,-19.1 -58.25,-24.07" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem10-visible)" id="metal-0-sides-sidem10" points="-37.47,-16.76 -36.62,-17.82 -36.62,-20.73 -37.47,-19.67" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-hole0_sidem1-visible)" id="metal-0-sides-hole0_sidem1" points="-65.02,-12.63 -58.25,-21.16 -58.25,-24.07 -65.02,-15.54" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem18" points="6.16,-11.93 9.96,-16.73 9.96,-19.64 6.16,-14.85" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem17" points="0.72,-13.42 6.16,-11.93 6.16,-14.85 0.72,-16.34" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem33-visible)" id="metal-0-sides-sidem33" points="-69.49,-12.56 -67.67,-12.06 -67.67,-14.98 -69.49,-15.47" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-1-sides-sidem24" points="17.03,-8.95 20.84,-13.75 20.84,-16.66 17.03,-11.87" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem8" points="-44.11,-5.6 -35.66,-16.26 -35.66,-19.17 -44.11,-8.52" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem25-visible)" id="metal-1-sides-sidem25" points="20.84,-13.75 45.31,-7.04 45.31,-9.95 20.84,-16.66" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem35-visible)" id="metal-0-sides-sidem35" points="-68.52,-11.0 -59.46,-8.51 -59.46,-11.43 -68.52,-13.91" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-1-sides-sidem23" points="11.6,-10.44 17.03,-8.95 17.03,-11.87 11.6,-13.36" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem5" points="-55.83,-7.52 -46.77,-5.03 -46.77,-7.95 -55.83,-10.43" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem7" points="-45.92,-6.1 -44.11,-5.6 -44.11,-8.52 -45.92,-9.01" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-0-sides-sidem4-visible)" id="metal-0-sides-sidem4" points="-58.79,-3.79 -55.83,-7.52 -55.83,-10.43 -58.79,-6.7" stroke-linejoin="round" fill="#7fb2cc"/>
+  <path stroke="#4f7f98" stroke-width="0.5" id="metal-0-top-pz" d="M -80.54 -12.66 L -93.22 3.32 L -53.34 14.25 L -40.66 -1.73 L -58.79 -6.7 L -55.83 -10.43 L -46.77 -7.95 L -45.92 -9.01 L -44.11 -8.52 L -35.66 -19.17 L -37.47 -19.67 L -36.62 -20.73 L -45.69 -23.22 L -42.73 -26.95 L -24.6 -21.98 L -19.95 -27.84 L 4.52 -21.13 L 0.72 -16.34 L 6.16 -14.85 L 9.96 -19.64 L 13.34 -23.9 L 17.15 -28.7 L 11.71 -30.19 L 7.9 -25.39 L -16.57 -32.1 L -11.92 -37.96 L -51.8 -48.89 L -64.48 -32.91 L -46.35 -27.94 L -49.31 -24.21 L -58.38 -26.7 L -59.22 -25.63 L -61.03 -26.13 L -69.49 -15.47 L -67.67 -14.98 L -68.52 -13.91 L -59.46 -11.43 L -62.41 -7.7 Z  M -46.89 -10.58 L -65.02 -15.54 L -58.25 -24.07 L -40.13 -19.1 Z " stroke-linejoin="round" fill-rule="evenodd" fill="#b9dcec"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem6" points="-46.77,-5.03 -45.92,-6.1 -45.92,-9.01 -46.77,-7.95" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem27-visible)" id="metal-1-sides-sidem27" points="40.66,-1.18 58.79,3.79 58.79,0.88 40.66,-4.09" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-1-sides-sidem14" points="80.54,9.75 93.22,-6.23 93.22,-9.14 80.54,6.84" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem12-visible)" id="metal-1-sides-sidem12" points="61.33,6.15 62.41,4.78 62.41,1.87 61.33,3.24" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-1-sides-sidem13" points="62.41,4.78 80.54,9.75 80.54,6.84 62.41,1.87" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem2" points="-53.34,17.16 -40.66,1.18 -40.66,-1.73 -53.34,14.25" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-hole0_sidem2-visible)" id="metal-1-sides-hole0_sidem2" points="41.0,11.24 57.97,7.6 57.97,4.69 41.0,8.32" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem30-visible)" id="metal-1-sides-sidem30" points="37.75,9.43 38.43,10.53 38.43,7.62 37.75,6.52" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-0-sides-sidem1" points="-93.22,6.23 -53.34,17.16 -53.34,14.25 -93.22,3.32" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-hole0_sidem3-visible)" id="metal-1-sides-hole0_sidem3" points="57.97,7.6 64.15,17.58 64.15,14.67 57.97,4.69" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem0-visible)" id="metal-1-sides-sidem0" points="36.55,10.94 43.81,22.66 43.81,19.75 36.55,8.02" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem10-visible)" id="metal-1-sides-sidem10" points="66.71,18.28 68.59,17.88 68.59,14.97 66.71,15.37" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem8-visible)" id="metal-1-sides-sidem8" points="47.44,23.66 67.4,19.39 67.4,16.48 47.44,20.75" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" clip-path="url(#metal-1-sides-sidem7-visible)" id="metal-1-sides-sidem7" points="46.35,25.03 47.44,23.66 47.44,20.75 46.35,22.12" stroke-linejoin="round" fill="#7fb2cc"/>
+  <path stroke="#4f7f98" stroke-width="0.5" id="metal-1-top-pz" d="M 36.55 8.02 L 43.81 19.75 L 42.73 21.12 L 24.6 16.15 L 11.92 32.14 L 51.8 43.07 L 64.48 27.08 L 46.35 22.12 L 47.44 20.75 L 67.4 16.48 L 66.71 15.37 L 68.59 14.97 L 61.33 3.24 L 62.41 1.87 L 80.54 6.84 L 93.22 -9.14 L 53.34 -20.07 L 48.69 -14.21 L 24.22 -20.92 L 28.02 -25.72 L 22.58 -27.21 L 18.78 -22.41 L 15.4 -18.15 L 11.6 -13.36 L 17.03 -11.87 L 20.84 -16.66 L 45.31 -9.95 L 40.66 -4.09 L 58.79 0.88 L 57.7 2.25 L 37.75 6.52 L 38.43 7.62 Z  M 64.15 14.67 L 47.17 18.3 L 41.0 8.32 L 57.97 4.69 Z " stroke-linejoin="round" fill-rule="evenodd" fill="#b9dcec"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-1-sides-sidem5" points="51.8,45.98 64.48,30.0 64.48,27.08 51.8,43.07" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#4f7f98" stroke-width="0.5" id="metal-1-sides-sidem4" points="11.92,35.05 51.8,45.98 51.8,43.07 11.92,32.14" stroke-linejoin="round" fill="#7fb2cc"/>
+  <polygon stroke="#6d1434" stroke-width="0.5" id="transmon-junction-0-top-pz" points="-69.03,-20.08 -61.42,-17.99 -57.87,-22.47 -65.48,-24.56" stroke-linejoin="round" fill="#d6336c"/>
+  <polygon stroke="#6d1434" stroke-width="0.5" id="transmon-junction-0-sides-sidem1" points="-61.42,-14.11 -57.87,-18.58 -57.87,-22.47 -61.42,-17.99" stroke-linejoin="round" fill="#9c1f4c"/>
+  <polygon stroke="#6d1434" stroke-width="0.5" id="transmon-junction-0-sides-sidem0" points="-69.03,-16.2 -61.42,-14.11 -61.42,-17.99 -69.03,-20.08" stroke-linejoin="round" fill="#9c1f4c"/>
+  <polygon stroke="#6d1434" stroke-width="0.5" id="transmon-junction-1-top-pz" points="-47.28,-14.12 -39.66,-12.03 -36.11,-16.51 -43.73,-18.59" stroke-linejoin="round" fill="#d6336c"/>
+  <polygon stroke="#6d1434" stroke-width="0.5" id="transmon-junction-1-sides-sidem1" points="-39.66,-8.15 -36.11,-12.62 -36.11,-16.51 -39.66,-12.03" stroke-linejoin="round" fill="#9c1f4c"/>
+  <polygon stroke="#6d1434" stroke-width="0.5" id="transmon-junction-1-sides-sidem0" points="-47.28,-10.23 -39.66,-8.15 -39.66,-12.03 -47.28,-14.12" stroke-linejoin="round" fill="#9c1f4c"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-3-sides-sidem1" points="50.64,11.28 53.85,7.24 53.85,3.35 50.64,7.4" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-3-top-pz" points="43.75,5.51 50.64,7.4 53.85,3.35 46.96,1.46" stroke-linejoin="round" fill="#3b5bdb"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-3-sides-sidem0" points="43.75,9.4 50.64,11.28 50.64,7.4 43.75,5.51" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-0-sides-sidem1" points="64.78,15.16 67.99,11.11 67.99,7.23 64.78,11.28" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-0-top-pz" points="57.89,9.39 64.78,11.28 67.99,7.23 61.1,5.34" stroke-linejoin="round" fill="#3b5bdb"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-0-sides-sidem0" points="57.89,13.27 64.78,15.16 64.78,11.28 57.89,9.39" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-2-sides-sidem1" points="44.04,19.6 47.26,15.55 47.26,11.66 44.04,15.71" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-2-top-pz" points="37.15,13.82 44.04,15.71 47.26,11.66 40.37,9.77" stroke-linejoin="round" fill="#3b5bdb"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-2-sides-sidem0" points="37.15,17.71 44.04,19.6 44.04,15.71 37.15,13.82" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-1-sides-sidem1" points="58.18,23.47 61.39,19.42 61.39,15.54 58.18,19.59" stroke-linejoin="round" fill="#2541a8"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-1-top-pz" points="51.29,17.7 58.18,19.59 61.39,15.54 54.51,13.65" stroke-linejoin="round" fill="#3b5bdb"/>
+  <polygon stroke="#182c75" stroke-width="0.5" id="protected-junction-1-sides-sidem0" points="51.29,21.58 58.18,23.47 58.18,19.59 51.29,17.7" stroke-linejoin="round" fill="#2541a8"/>
+</g>
+  </g>
+</svg>
